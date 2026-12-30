@@ -11,19 +11,25 @@
 		{
 			"path": "pages/tabbar/tabbar-1/tabbar-1",
 			"style": {
-				"navigationBarTitleText": "首页"
+				"navigationBarTitleText": "元旦自驾游规划",
+				"navigationBarBackgroundColor": "#FFF6EC",
+				"backgroundColor": "#FFF6EC"
 			}
 		},
 		{
 			"path": "pages/tabbar/health/index",
 			"style": {
-				"navigationBarTitleText": "健康"
+				"navigationBarTitleText": "健康能量站",
+				"navigationBarBackgroundColor": "#F1FBF5",
+				"backgroundColor": "#F1FBF5"
 			}
 		},
 		{
 			"path": "pages/tabbar/health/timeCalc",
 			"style": {
-				"navigationBarTitleText": "时间计算"
+				"navigationBarTitleText": "生命余额",
+				"navigationBarBackgroundColor": "#FFF6EC",
+				"backgroundColor": "#FFF6EC"
 			}
 		},
 		{
@@ -64,10 +70,10 @@
 		"backgroundColor": "#F8F8F8"
 	},
 	"tabBar": {
-		"borderStyle": "black",
+		"borderStyle": "white",
 		"backgroundColor": "#ffffff",
-		"color": "#8F8F94",
-		"selectedColor": "#1296db",
+		"color": "#C9A7B4",
+		"selectedColor": "#FF7A9A",
 		"list": [{
 				"pagePath": "pages/tabbar/tabbar-1/tabbar-1",
 				"iconPath": "static/img/tabbar/home.png",
