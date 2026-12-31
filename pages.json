@@ -33,6 +33,66 @@
 			}
 		},
 		{
+			"path": "pages/tabbar/game/index",
+			"style": {
+				"navigationBarTitleText": "副驾游戏厅",
+				"navigationBarBackgroundColor": "#FFF6EC",
+				"backgroundColor": "#FFF6EC"
+			}
+		},
+		{
+			"path": "pages/games/flip/flip",
+			"style": {
+				"navigationBarTitleText": "3D 翻翻乐",
+				"navigationBarBackgroundColor": "#FFF6EC",
+				"backgroundColor": "#FFF6EC",
+				"disableScroll": true
+			}
+		},
+		{
+			"path": "pages/games/mole/mole",
+			"style": {
+				"navigationBarTitleText": "3D 打地鼠",
+				"navigationBarBackgroundColor": "#F1FBF5",
+				"backgroundColor": "#F1FBF5",
+				"disableScroll": true
+			}
+		},
+		{
+			"path": "pages/games/game2048/game2048",
+			"style": {
+				"navigationBarTitleText": "2048 合成",
+				"navigationBarBackgroundColor": "#FFF6EC",
+				"backgroundColor": "#FFF6EC",
+				"disableScroll": true
+			}
+		},
+		{
+			"path": "pages/games/reaction/reaction",
+			"style": {
+				"navigationBarTitleText": "绿灯亮了",
+				"navigationBarBackgroundColor": "#F0F6FF",
+				"backgroundColor": "#F0F6FF",
+				"disableScroll": true
+			}
+		},
+		{
+			"path": "pages/tabbar/watch/index",
+			"style": {
+				"navigationBarTitleText": "副驾看剧指南",
+				"navigationBarBackgroundColor": "#FFF6EC",
+				"backgroundColor": "#FFF6EC"
+			}
+		},
+		{
+			"path": "pages/tabbar/photo/index",
+			"style": {
+				"navigationBarTitleText": "副驾出片指南",
+				"navigationBarBackgroundColor": "#FFF4EA",
+				"backgroundColor": "#FFF4EA"
+			}
+		},
+		{
 			"path": "pages/tabbar/tabbar-3/tabbar-3",
 			"style": {
 				"navigationBarTitleText": "创作"
@@ -85,6 +145,24 @@
 				"iconPath": "static/img/tabbar/guanzhu.png",
 				"selectedIconPath": "static/img/tabbar/guanzhuactive.png",
 				"text": "健康"
+			},
+			{
+				"pagePath": "pages/tabbar/game/index",
+				"iconPath": "static/img/tabbar/game.png",
+				"selectedIconPath": "static/img/tabbar/gameactive.png",
+				"text": "游戏"
+			},
+			{
+				"pagePath": "pages/tabbar/watch/index",
+				"iconPath": "static/img/tabbar/watch.png",
+				"selectedIconPath": "static/img/tabbar/watchactive.png",
+				"text": "看剧"
+			},
+			{
+				"pagePath": "pages/tabbar/photo/index",
+				"iconPath": "static/img/tabbar/camera.png",
+				"selectedIconPath": "static/img/tabbar/cameraactive.png",
+				"text": "摄影"
 			}
 			//#ifdef MP-WEIXIN
 			// {

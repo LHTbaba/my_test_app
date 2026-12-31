@@ -15,8 +15,8 @@
 			<view class="hero-main">
 				<view class="hero-titles">
 					<text class="hero-kicker">NANCHANG ⇄ HANGZHOU</text>
-					<text class="hero-title">三天两夜跨年安排</text>
-					<text class="hero-title hero-title-sub">涛哥自驾游行程分享</text>
+					<text class="hero-title">跨年三天两夜</text>
+					<text class="hero-title hero-title-sub">自驾游行程分享</text>
 					<text class="hero-sub">南昌 → 桐庐 → 杭州 → 南昌</text>
 				</view>
 				<view class="mascot-wrap">
@@ -574,16 +574,16 @@ export default {
 	},
 	onShareAppMessage() {
 		return {
-			title: '元旦自驾游｜南昌→桐庐→杭州 3天2夜躺平攻略🚙',
+			title: '元旦自驾游🚙｜准备出发咯~',
 			path: '/pages/tabbar/tabbar-1/tabbar-1',
-			imageUrl: 'https://images.unsplash.com/photo-1599571234909-29ed5d1321d6?auto=format&fit=crop&w=500&h=400&q=75'
+			imageUrl: '/static/img/首页分享.jpg'
 		};
 	},
 	onShareTimeline() {
 		return {
-			title: '元旦自驾游｜南昌→桐庐→杭州 3天2夜躺平攻略🚙',
+			title: '元旦自驾游🚙｜准备出发咯~',
 			query: '',
-			imageUrl: 'https://images.unsplash.com/photo-1599571234909-29ed5d1321d6?auto=format&fit=crop&w=500&h=400&q=75'
+			imageUrl: '/static/img/首页分享.jpg'
 		};
 	},
 	methods: {
