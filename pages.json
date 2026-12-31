@@ -146,12 +146,12 @@
 				"selectedIconPath": "static/img/tabbar/guanzhuactive.png",
 				"text": "健康"
 			},
-			{
-				"pagePath": "pages/tabbar/game/index",
-				"iconPath": "static/img/tabbar/game.png",
-				"selectedIconPath": "static/img/tabbar/gameactive.png",
-				"text": "游戏"
-			},
+			// {
+			// 	"pagePath": "pages/tabbar/game/index",
+			// 	"iconPath": "static/img/tabbar/game.png",
+			// 	"selectedIconPath": "static/img/tabbar/gameactive.png",
+			// 	"text": "游戏"
+			// },
 			{
 				"pagePath": "pages/tabbar/watch/index",
 				"iconPath": "static/img/tabbar/watch.png",
